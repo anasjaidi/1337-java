@@ -10,14 +10,25 @@ public  class Program {
             System.err.println("IllegalArgument");
             return;
         }
+
+        int iterations = 0;
+
         int i = 2;
-        while   (i < Math.sqrt(number)) {
+
+        boolean prime = true;
+
+        while   (i * i <= number) {
+            iterations += 1;
+
             if (number % i == 0) {
-                System.out.println(i);
+                prime = false;
                 break;
             }
             i++;
         }
+
+        System.out.print(prime);
+        System.out.print(iterations);
 
     }
 }
